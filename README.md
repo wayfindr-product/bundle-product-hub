@@ -57,3 +57,9 @@ BASE_PATH=./ OUT_DIR=dist-artifact VITE_ARTIFACT=1 npx vite build
 ```
 
 Publish the files in `dist-artifact` as the artifact's files.
+
+The artifact host cannot attach the GitHub Pages build directly, so `scripts/single-file.mjs` folds the artifact build into one HTML file (`dist-artifact/bundle-product-hub.html`) that is uploaded as the artifact's only file:
+
+```bash
+node scripts/single-file.mjs
+```
